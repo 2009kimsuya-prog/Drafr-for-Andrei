@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="theme-color" content="#141b17">
+		<meta name="description" content="Карточка компьютерной игры с информацией об оценке рекламных и платёжных механик.">
+		<title>Карточка игры — Без доната?</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="style.css">
+		<script src="games.js" defer></script>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="index.html#top" aria-label="Без доната? На главную">
+				<span class="brand-mark" aria-hidden="true">Б</span>
+				<span>без доната<span class="brand-dot">?</span></span>
+			</a>
+			<nav class="site-nav" aria-label="Основная навигация">
+				<a class="is-current" href="index.html#catalog">Каталог</a>
+				<a href="index.html#method">Как считаем</a>
+			</nav>
+			<span class="submit-link" aria-label="Форма предложения игры появится позже">Предложить игру <span aria-hidden="true">скоро</span></span>
+		</header>
+
+		<main class="game-detail-page">
+			<a class="back-link" href="index.html#catalog">← Все игры</a>
+
+			<section class="detail-hero" aria-labelledby="page-title">
+				<div class="detail-game-info">
+					<div class="game-art detail-art" id="game-art" aria-hidden="true"><img id="game-cover" alt=""></div>
+					<div class="detail-description">
+						<p class="eyebrow" id="game-category"></p>
+						<h1 id="page-title"></h1>
+						<p id="game-description"></p>
+					</div>
+				</div>
+				<aside class="detail-score" id="game-score">
+					<span>Индекс давления</span>
+					<strong id="score-value"></strong>
+					<span id="score-level"></span>
+					<p id="score-note"></p>
+				</aside>
+			</section>
+
+			<section class="detail-breakdown" id="game-breakdown" aria-labelledby="breakdown-title">
+				<p class="eyebrow">Оценка игры</p>
+				<h2 id="breakdown-title">Из чего складывается оценка</h2>
+				<p class="detail-breakdown-intro">Оценки по каждому критерию и индекс.</p>
+				<ul class="detail-ratings">
+					<li class="detail-rating">
+						<h3>Реклама</h3>
+						<span class="detail-rating-value" data-rating="ads"></span>
+						<p>Оцениваем частоту показов, возможность их пропустить и влияние рекламы на игровой процесс.</p>
+					</li>
+					<li class="detail-rating">
+						<h3>Pay-to-win</h3>
+						<span class="detail-rating-value" data-rating="payToWin"></span>
+						<p>Оцениваем, дают ли покупки заметное преимущество и насколько оно влияет на прогресс или соревнование.</p>
+					</li>
+					<li class="detail-rating">
+						<h3>Платёжная стена</h3>
+						<span class="detail-rating-value" data-rating="paywall"></span>
+						<p>Оцениваем, как рано продолжение игры или важный прогресс начинают требовать оплаты.</p>
+					</li>
+				</ul>
+			</section>
+
+			<aside class="source-panel" id="game-source" aria-labelledby="source-title">
+				<h2 id="source-title">Источники и проверка</h2>
+				<p id="source-note"></p>
+				<dl class="source-facts">
+					<div>
+						<dt>Наблюдения разметчика</dt>
+						<dd id="source-observations"></dd>
+					</div>
+					<div>
+						<dt>Версия игры</dt>
+						<dd id="source-version"></dd>
+					</div>
+					<div>
+						<dt>Дата проверки</dt>
+						<dd id="source-date"></dd>
+					</div>
+					<div>
+						<dt>Источники</dt>
+						<dd id="source-links"></dd>
+					</div>
+					<div>
+						<dt>Скриншоты</dt>
+						<dd id="source-screenshots"></dd>
+					</div>
+				</dl>
+			</aside>
+		</main>
+
+		<footer class="site-footer">
+			<a class="brand" href="index.html#top" aria-label="Без доната? На главную">
+				<span class="brand-mark" aria-hidden="true">Б</span>
+				<span>без доната<span class="brand-dot">?</span></span>
+			</a>
+			<p>Оценки добавляются после игрового тестирования</p>
+			<a href="index.html#catalog">Вернуться к каталогу</a>
+		</footer>
+	</body>
+</html>
